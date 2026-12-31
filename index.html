@@ -2,153 +2,78 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<title>ApexBall</title>
-<meta name="claude:search" content="Home page of ApexBall, a 3-on-3 arena soccer mobile game coming to Android. Visitors pick one of 12 heroes and the page takes that hero's colour, watch the trailer, see screenshots and find the contact address. In Turkish and English.">
-<meta name="description" content="ApexBall: 3'e 3 arena futbolu. 12 kahraman, gösterişli goller ve kendi kulübün. Yakında Android'de.">
+<title>ApexBall | 3’e 3 arena futbolu</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta property="og:title" content="ApexBall"><meta property="og:description" content="3'e 3 arena futbolu. 12 kahraman, gösterişli goller ve kendi kulübün."><meta property="og:image" content="https://hakangnes.github.io/apexballgame/m/paylas.jpg"><meta property="og:url" content="https://hakangnes.github.io/apexballgame/"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="m/ikon.png">
-<link rel="stylesheet" href="site.css">
+<meta name="description" content="12 kahraman, gösterişli goller ve kendi kulübün. ApexBall yakında Google Play’de.">
+<meta name="theme-color" content="#070b11">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ApexBall"><meta property="og:title" content="ApexBall | 3’e 3 arena futbolu"><meta property="og:description" content="12 kahraman, gösterişli goller ve kendi kulübün. ApexBall yakında Google Play’de."><meta property="og:url" content="https://hakangnes.github.io/apexballgame/"><meta property="og:image" content="https://hakangnes.github.io/apexballgame/a/paylas.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hakangnes.github.io/apexballgame/"><link rel="alternate" hreflang="tr" href="https://hakangnes.github.io/apexballgame/"><link rel="alternate" hreflang="en" href="https://hakangnes.github.io/apexballgame/en/">
+<link rel="icon" type="image/png" href="a/ikon.png"><link rel="apple-touch-icon" href="a/ikon.png">
+<link rel="preload" as="font" type="font/woff2" href="a/f/sofia-sans-extra-condensed-latin-wght-italic.woff2" crossorigin>
+<link rel="stylesheet" href="a/site.css">
+<link rel="stylesheet" href="a/home.css">
+<link rel="preload" as="image" href="a/govde.webp"><script>try{if(!localStorage.getItem('dil')&&!/^tr/i.test(navigator.language||'tr')&&!/claude/.test(location.host)){localStorage.setItem('dil','en');location.replace('en/index.html'+location.hash)}}catch(e){}</script>
 </head>
 <body>
-<style>
-.top{position:relative;background:radial-gradient(80% 70% at 66% 38%,var(--c),var(--c) 45%,color-mix(in srgb,var(--c) 45%,#05070b) 100%);transition:background .3s;overflow:clip}
-.top::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(#0000,var(--ink));pointer-events:none}
-nav{display:flex;align-items:center;gap:8px 26px;padding-block:16px;position:relative;z-index:3}
-nav img{width:92px;height:auto;margin-right:auto}
-nav a{text-decoration:none;font-size:15px;padding:11px 0}
-nav a:hover{text-decoration:underline}
-nav button{min-width:48px;min-height:44px;font-size:15px;color:#fff;background:#0000;border:2px solid #fff9;border-radius:8px;cursor:pointer}
-nav button:hover{background:#fff;color:#111}
-.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0 24px;position:relative;z-index:1}
-.say{align-self:center;padding-block:12px 40px;display:grid;gap:18px;justify-items:start}
-.say h1{font-size:clamp(38px,5.6vw,70px);line-height:1.02;text-wrap:balance}
-.say p{font-size:19px;max-width:40ch}
-.tag{font-size:17px;background:#fff;color:#10131a;padding:12px 20px;border-radius:8px}
-.who{border-top:2px solid #fff6;padding-top:18px;margin-top:8px;width:min(440px,100%);min-height:158px}
-.who .name{font-size:30px;line-height:1.15}
-.who b{font:400 18px/1.3 Goldman,sans-serif;display:block;margin-top:8px}
-.who p{font-size:17px}
-.fig{position:relative;height:clamp(420px,56vw,690px)}
-.fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 26px 22px #0007)}
-.fig::before{content:"";position:absolute;left:8%;right:8%;bottom:-1.5%;height:11%;background:radial-gradient(closest-side,#000a,#0000)}
-.pick{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;position:relative;z-index:3;padding-block:14px 34px}
-.pick button{padding:0;border:0;border-radius:10px;overflow:hidden;cursor:pointer;background:color-mix(in srgb,var(--b) 70%,#0b0d12);aspect-ratio:1;box-shadow:inset 0 0 0 2px #fff3}
-.pick button img{width:100%;height:100%;object-fit:cover}
-.pick button:hover{box-shadow:inset 0 0 0 2px #fff}
-.pick button[aria-pressed=true]{box-shadow:0 0 0 3px #fff}
-@media(max-width:760px){
- nav a{display:none}.stage{grid-template-columns:minmax(0,1fr)}.fig{grid-row:1;height:min(112vw,520px)}.say{padding-block:20px 18px}.say p{font-size:17px}.pick{grid-template-columns:repeat(6,minmax(0,1fr))}.who{min-height:0}}
-</style>
-<header class="top">
- <div class="in">
-  <nav><img src="m/logo.webp" alt="ApexBall" width="92" height="78">
-   <a href="#video"><span lang="tr">Tanıtım</span><span lang="en">Trailer</span></a>
-   <a href="#oyun"><span lang="tr">Oyun</span><span lang="en">The game</span></a>
-   <a href="#iletisim"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
-   <button id="dil" type="button" aria-label="Switch language / Dili değiştir">EN</button></nav>
-  <div class="stage">
-   <div class="say">
-    <h1><span lang="tr">3’e 3 arena futbolu</span><span lang="en">3-on-3 arena soccer</span></h1>
-    <p lang="tr">Kahramanını seç, takımını kur, ağları salla. Her kahramanın kendi yeteneği var.</p>
-    <p lang="en">Pick your hero, build your team and hit the back of the net. Every hero has an ability of their own.</p>
-    <span class="tag"><span lang="tr">Yakında Android’de</span><span lang="en">Coming soon to Android</span></span>
-    <div class="who" aria-live="polite"><div class="name" id="ad">Demirci</div><b id="yet">Örs Darbesi</b><p id="acik">Yere vurur: yakındaki rakipler savrulur, top düşer.</p></div>
-   </div>
-   <div class="fig"><img id="kah" src="k/Demirci.webp" alt="Demirci"></div>
-  </div>
-  <div class="pick" id="sec"></div>
- </div>
-</header>
+<header class="bar"><div><a class="logo" href="index.html"><img src="a/logo.webp" alt="ApexBall" width="78" height="65"></a><nav><a href="#goller">Goller</a><a href="#kahramanlar">Kahramanlar</a><a href="#kariyer">Kariyer</a><a href="destek.html">Destek</a></nav><a class="lang" id="dil" href="en/index.html" lang="en" hreflang="en">English</a></div></header>
+<main>
+<section class="hero" id="ust"><img class="bg" src="a/stat.webp" alt="" width="2560" height="1440">
+<div class="art" id="art"><img src="a/golge.webp" alt=""><img data-d="6" src="a/govde.webp" alt="Pehlivan"><img class="isilti" data-d="12" src="a/isilti.webp" alt=""><img class="top" data-d="24" src="a/top.webp" alt=""></div><canvas id="kiv" aria-hidden="true"></canvas>
+<div class="say"><h1>3’e 3<br>arena<br>futbolu</h1><p>12 kahramandan birini seç, kulübünü kur, ligin zirvesine çık. Attığın gol ejderha da uyandırır, sahayı buza da çevirir.</p><div class="cta"><button class="btn" type="button" id="ac"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M0 0l18 10L0 20z" fill="currentColor"/></svg>Fragmanı izle</button><span class="soon">Yakında Google Play’de</span></div></div></section>
 
-<style>
-.film{padding-block:clamp(48px,7vw,96px)}
-.film .in{display:grid;gap:26px}
-.film video{width:100%;aspect-ratio:16/9;background:#000;border-radius:14px}
-</style>
-<section class="film" id="video"><div class="in">
- <h2><span lang="tr">Yarım dakikada ApexBall</span><span lang="en">ApexBall in half a minute</span></h2>
- <video id="film" controls playsinline preload="none" poster="m/film.jpg"></video>
-</div></section>
+<section class="goal" id="goller"><video muted playsinline preload="none" poster="a/v/gol1.jpg" data-src="a/v/gol1.mp4" class=on></video><video muted playsinline preload="none" poster="a/v/gol2.jpg" data-src="a/v/gol2.mp4"></video><video muted playsinline preload="none" poster="a/v/gol3.jpg" data-src="a/v/gol3.mp4"></video>
+<div><h2>Golün büyüğü<br>stadı sarsar</h2></div>
+<div class="tabs"><button type="button" aria-pressed="true"><span class="d">Ejder Uyanışı</span><span>Kalenin içinden bir ejderha çıkar ve stadın üstünde uçar.</span></button><button type="button" aria-pressed="false"><span class="d">Kara Delik</span><span>Kalenin önünde bir kara delik açılır, sonra patlar.</span></button><button type="button" aria-pressed="false"><span class="d">Buz Çağı</span><span>Kalenin önü bir anda buz kristalleriyle kaplanır.</span></button></div></section>
 
-<style>
-.game{background:var(--c);transition:background .3s;padding-block:clamp(48px,7vw,96px)}
-.rows{display:grid;gap:clamp(44px,6vw,84px)}
-.row{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px 48px;align-items:center}
-.row:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}
-.row:nth-child(even) img{order:2}
-.row img{border-radius:12px;width:100%;height:auto;box-shadow:0 18px 50px #0006}
-.row div{display:grid;gap:12px}
-.row p{font-size:18px}
-@media(max-width:760px){.row,.row:nth-child(even){grid-template-columns:minmax(0,1fr)}.row:nth-child(even) img{order:0}}
-</style>
-<section class="game" id="oyun"><div class="in rows">
- <div class="row"><img src="m/mac.webp" alt="" width="1280" height="720" loading="lazy"><div>
-  <h2><span lang="tr">Top taca çıkmaz, oyun sürer</span><span lang="en">No throw-ins, play keeps moving</span></h2>
-  <p lang="tr">Pas at, çalım at, falsolu vur, topu rakibin ayağından al. İstersen tek oyuncuyu yönet ve arkadaşından pas iste, istersen top kimdeyse onu oyna.</p>
-  <p lang="en">Pass, dribble, bend your shots and win the ball back. Control one player and call for the pass, or play whoever has the ball.</p></div></div>
- <div class="row"><img src="m/gol.webp" alt="" width="1280" height="720" loading="lazy"><div>
-  <h2><span lang="tr">Her gol bir gösteri</span><span lang="en">Every goal is a show</span></h2>
-  <p lang="tr">Ejder uyanışı, buz çağı, kara delik. Efsanevi kostümlerin kendine özel gol sevinçleri var, golünü ağır çekimde yeniden izlersin.</p>
-  <p lang="en">A waking dragon, an ice age, a black hole. Legendary costumes come with their own celebrations, and you can watch your goal again in slow motion.</p></div></div>
- <div class="row"><img class="tr" src="m/kariyer_tr.webp" lang="tr" alt="" width="1280" height="720" loading="lazy"><img src="m/kariyer_en.webp" lang="en" alt="" width="1280" height="720" loading="lazy"><div>
-  <h2><span lang="tr">Kendi kulübünü kur</span><span lang="en">Build your own club</span></h2>
-  <p lang="tr">18 takımlı ligde sezon sezon yüksel. Röportajda cevabını seç, transfer teklifini pazarlık et, tesislerini büyüt.</p>
-  <p lang="en">Climb an 18-team league season after season. Choose your interview answers, negotiate your transfer and grow your facilities.</p></div></div>
-</div></section>
+<section class="play"><video class="auto" muted loop playsinline preload="none" poster="a/v/mac.jpg" data-src="a/v/mac.mp4"></video>
+<div class="txt"><h2>Dört düğme.<br>Gerisi sende.</h2><ul class="keys"><li><b style="--k:#b5443a" aria-hidden="true">Şut</b><p>Basılı tut. Ne kadar tutarsan o kadar sert vurursun.</p></li><li><b style="--k:#23759d" aria-hidden="true">Pas</b><p>Topu arkadaşına yollar. Top sende değilken basarsan pas istersin.</p></li><li><b style="--k:#3f8a4a" aria-hidden="true">Hava</b><p>Savunmanın üstünden aşan havadan pas.</p></li><li><b style="--k:#a8780f" aria-hidden="true">Kap</b><p>Müdahale düğmesi: topu rakibin ayağından alırsın.</p></li></ul></div></section>
 
-<style>
-.end{padding-block:clamp(48px,7vw,96px)}
-.end .in{display:grid;gap:16px}
-.end a.mail{font:400 clamp(22px,4.6vw,46px)/1.2 Goldman,sans-serif;overflow-wrap:anywhere;width:fit-content;padding-block:6px}
-.end p{color:var(--soft)}
-</style>
-<section class="end" id="iletisim"><div class="in">
- <h2><span lang="tr">Bize yaz</span><span lang="en">Write to us</span></h2>
- <a class="mail" href="mailto:apexballnet@gmail.com">apexballnet@gmail.com</a>
- <p lang="tr">Önerin, sorun ya da bulduğun bir hata mı var? Bu adrese yazabilirsin. Oyun 13 yaş ve üzeri içindir, Türkçe ve İngilizce oynanır.</p>
- <p lang="en">Got an idea, a question or a bug to report? Write to this address. The game is for players aged 13 and over and is playable in English and Turkish.</p>
-</div></section>
-<footer><div class="in"><img src="m/logo.webp" alt="" width="84" height="71">
- <a href="gizlilik.html"><span lang="tr">Gizlilik politikası</span><span lang="en">Privacy policy</span></a>
- <span id="sosyal"></span>
- <span>Crowd sounds: “Free Crowd Cheering Sounds” by Gregor Quendel, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (edited)</span></div></footer>
+<section class="heroes" id="kahramanlar" style="--c:#285ec0"><div class="big d" id="buyuk" aria-hidden="true">Pehlivan</div>
+<div class="top2"><h2>12 kahraman,<br>12 yetenek</h2></div>
+<div class="ring"><div><span class="d ad" id="ad">Pehlivan</span><p><b id="tur">İnsan</b><br><span id="tag">Dev omuzlu güreşçi, göğsünde enerji çekirdeği</span></p></div>
+<figure><img id="kah" src="a/k/Pehlivan.webp" alt="Pehlivan" loading="lazy"></figure>
+<div aria-live="polite"><span>Yeteneği</span><span class="d yet" id="yet">Kement</span><p id="ack">Önündeki top taşıyanı yakalar, topu kapar.</p></div></div>
+<div class="pick" id="sec"><button type="button" aria-label="Pehlivan" aria-pressed="true"><img src="a/k/Pehlivan_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Demirci" aria-pressed="false"><img src="a/k/Demirci_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Kapoeyra" aria-pressed="false"><img src="a/k/Kapoeyra_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="İtfaiyeci" aria-pressed="false"><img src="a/k/Itfaiyeci_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Kurye" aria-pressed="false"><img src="a/k/Kurye_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Dalgıç" aria-pressed="false"><img src="a/k/Dalgic_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Cerrah" aria-pressed="false"><img src="a/k/Cerrah_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Pilot" aria-pressed="false"><img src="a/k/Pilot_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Hamal" aria-pressed="false"><img src="a/k/Hamal_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Kule" aria-pressed="false"><img src="a/k/Kule_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Kazan" aria-pressed="false"><img src="a/k/Kazan_y.webp" alt="" width="176" height="176" loading="lazy"></button><button type="button" aria-label="Şimşek" aria-pressed="false"><img src="a/k/Simsek_y.webp" alt="" width="176" height="176" loading="lazy"></button></div></section>
 
+<section class="cos"><div class="hd"><h2>Her efsanenin bir sevinci var</h2><div class="arr"><button type="button" id="geri" aria-label="Önceki">←</button><button type="button" id="ileri" aria-label="Sonraki">→</button></div></div>
+<div class="rail" id="ray" tabindex="0" role="region" aria-label="Her efsanenin bir sevinci var"><article><video class="auto" muted loop playsinline preload="none" poster="a/v/s_ejder.jpg" data-src="a/v/s_ejder.mp4"></video><div class="d">Ejder Demircisi</div><p>Demirci: Ejder Ateşi</p></article><article><video class="auto" muted loop playsinline preload="none" poster="a/v/s_doktor.jpg" data-src="a/v/s_doktor.mp4"></video><div class="d">Kara Doktor</div><p>Cerrah: Kara Kanatlar</p></article><article><video class="auto" muted loop playsinline preload="none" poster="a/v/s_karnaval.jpg" data-src="a/v/s_karnaval.mp4"></video><div class="d">Karnaval</div><p>Kapoeyra: Samba Zamanı</p></article><article><video class="auto" muted loop playsinline preload="none" poster="a/v/s_ekspres.jpg" data-src="a/v/s_ekspres.mp4"></video><div class="d">Altın Ekspres</div><p>Kurye: Altın Teslimat</p></article><article><video class="auto" muted loop playsinline preload="none" poster="a/v/s_dalgic.jpg" data-src="a/v/s_dalgic.mp4"></video><div class="d">Antik Dalgıç</div><p>Dalgıç: Derin Dalış</p></article><article><video class="auto" muted loop playsinline preload="none" poster="a/v/s_simsek.jpg" data-src="a/v/s_simsek.mp4"></video><div class="d">Kızıl Şimşek</div><p>Şimşek: Işınlanma</p></article></div></section>
+
+<section class="car" id="kariyer"><div><h2>Kulübünü kur,<br>lige gir</h2><div class="list" id="list"><button type="button" data-e="a/e/kariyer_tr.webp" aria-pressed="true"><span class="d">Kariyer</span><span>18 takımlı ligde sezon sezon yüksel. İyi oynarsan başka kulüpler seni ister.</span></button><button type="button" data-e="a/e/kulup_tr.webp" aria-pressed="false"><span class="d">Kulüp</span><span>Adını, armanı ve renklerini sen seçersin. Tesislerini büyüt, müzeni kupalarla doldur.</span></button><button type="button" data-e="a/e/roportaj_tr.webp" aria-pressed="false"><span class="d">Röportaj</span><span>Maçtan sonra mikrofonlar sana uzanır. Verdiğin sözler unutulmaz.</span></button><button type="button" data-e="a/e/turnuva_tr.webp" aria-pressed="false"><span class="d">Turnuva</span><span>8 takım, 3 tur, tek kupa. Beraberlik penaltılara gider.</span></button><button type="button" data-e="a/e/magaza_tr.webp" aria-pressed="false"><span class="d">Mağaza</span><span>Kostümler, toplar, gol gösterileri. Hiçbiri seni güçlendirmez, yalnız görünüşünü değiştirir.</span></button></div></div>
+<div class="phone"><img id="ekr" src="a/e/kariyer_tr.webp" alt="Kariyer" width="1600" height="900" loading="lazy"></div></section>
+
+<section class="last"><div><h2>Santrada görüşürüz</h2><p>ApexBall yakında Android telefonlar için Google Play’de.</p></div>
+<div class="row" aria-hidden="true"><img src="a/serit.webp" alt="" width="4305" height="620" loading="lazy"><img src="a/serit.webp" alt="" width="4305" height="620" loading="lazy"></div></section>
+</main>
+<footer><div class="cols"><div><img src="a/logo.webp" alt="ApexBall" width="120" height="100" loading="lazy"></div>
+<div><h3>Oyun</h3><a href="#goller">Goller</a><a href="#kahramanlar">Kahramanlar</a><a href="#kariyer">Kariyer</a></div>
+<div><h3>Yardım</h3><a href="destek.html">Sık sorulanlar</a><a href="destek.html#iletisim">İletişim</a><a href="basin.html">Basın kiti</a></div>
+<div><h3>Yasal</h3><a href="gizlilik.html">Gizlilik politikası</a><a href="kunye.html">Künye</a></div></div>
+<div class="legal"><span>© 2026 ApexBall</span><span>13 yaş ve üzeri için</span></div></footer>
+<dialog id="film"><button type="button" aria-label="Kapat">✕</button><video controls playsinline preload="none" poster="a/v/film_tr.jpg" data-src="a/v/tanitim_tr.mp4"></video></dialog>
 <script>
-{
-// Sosyal medya adresleri belli olunca tirnak iclerine yaz; bos olan gorunmez.
-const SOCIAL = { Instagram: '', TikTok: '', YouTube: '' };
-const HEROES = /*HEROES*/[{"id": "Pehlivan", "c": "#285ec0", "tr": ["Pehlivan", "Kement", "Önündeki top taşıyanı yakalar, topu kapar."], "en": ["Wrestler", "Lasso", "Grabs the ball carrier and takes the ball."]},
-  {"id": "Demirci", "c": "#b83129", "tr": ["Demirci", "Örs Darbesi", "Yere vurur: rakipler savrulur, top düşer."], "en": ["Blacksmith", "Anvil Slam", "Slams the ground and throws rivals back."]},
-  {"id": "Kapoeyra", "c": "#218481", "tr": ["Kapoeyra", "Ginga", "1,6 saniye müdahale edilemez ve hızlanır."], "en": ["Capoeira", "Ginga", "Untackleable and faster for 1.6 seconds."]},
-  {"id": "Itfaiyeci", "c": "#b8332f", "tr": ["İtfaiyeci", "Hortum", "Rakipleri tazyikli suyla iter, yavaşlatır."], "en": ["Firefighter", "Fire Hose", "Pushes rivals back with a water jet."]},
-  {"id": "Kurye", "c": "#208143", "tr": ["Kurye", "Ekspres", "3 saniye hızlanır, pasları hedefe kilitlenir."], "en": ["Courier", "Express", "3 seconds of speed and locked-on passes."]},
-  {"id": "Dalgic", "c": "#b3632d", "tr": ["Dalgıç", "Pervane", "Topla birlikte hızla ileri fırlar."], "en": ["Diver", "Propeller", "Launches forward with the ball."]},
-  {"id": "Cerrah", "c": "#2f37b8", "tr": ["Cerrah", "Neşter", "Rakibin topunu örümcek kollarla çeker."], "en": ["Surgeon", "Scalpel", "Snatches the ball with spider arms."]},
-  {"id": "Pilot", "c": "#2f78b8", "tr": ["Pilot", "Art Yakıcı", "1,8 saniye boyunca çok yüksek hız."], "en": ["Pilot", "Afterburner", "Extreme speed for 1.8 seconds."]},
-  {"id": "Hamal", "c": "#a8692b", "tr": ["Hamal", "Yük Kalkanı", "3 saniye müdahale edilemez."], "en": ["Porter", "Cargo Shield", "Can't be tackled for 3 seconds."]},
-  {"id": "Kule", "c": "#2982a3", "tr": ["Kule", "Gözcü Işını", "Önündeki rakipleri ağırlaştırır."], "en": ["Tower", "Lookout Beam", "Slows down every rival ahead."]},
-  {"id": "Kazan", "c": "#228844", "tr": ["Kazan", "Buhar Bulutu", "Bulutun içindeki rakipler yavaşlar."], "en": ["Boiler", "Steam Cloud", "Rivals inside the cloud slow down."]},
-  {"id": "Simsek", "c": "#bc4c9b", "tr": ["Şimşek", "Yıldırım", "Topla birlikte 6 metre ileri ışınlanır."], "en": ["Bolt", "Lightning", "Teleports 6 m forward with the ball."]}];
-const $ = i => document.getElementById(i), root = document.documentElement;
-let cur = 0;
-const lang = () => root.lang;
-function show(i) {
-  cur = i; const h = HEROES[i], t = h[lang()];
-  root.style.setProperty('--c', h.c);
-  $('kah').src = 'k/' + h.id + '.webp'; $('kah').alt = t[0];
-  $('ad').textContent = t[0]; $('yet').textContent = t[1]; $('acik').textContent = t[2];
-  [...$('sec').children].forEach((b, k) => { b.setAttribute('aria-pressed', k === i); b.setAttribute('aria-label', HEROES[k][lang()][0]); });
-}
-function setLang(l) {
-  root.lang = l; $('dil').textContent = l === 'tr' ? 'EN' : 'TR';
-  $('film').src = 'm/tanitim_' + l + '.mp4'; show(cur);
-}
-$('sec').innerHTML = HEROES.map(h => `<button type="button" style="--b:${h.c}"><img src="k/${h.id}_y.webp" alt="" width="160" height="160"></button>`).join('');
-$('sec').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show([...$('sec').children].indexOf(b)); });
-$('dil').addEventListener('click', () => setLang(lang() === 'tr' ? 'en' : 'tr'));
-$('sosyal').append(...Object.entries(SOCIAL).filter(s => s[1]).flatMap(([n, u]) => { const a = document.createElement('a'); a.href = u; a.textContent = n; a.style.marginRight = '20px'; return a; }));
-setLang((navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en');
+{document.getElementById('dil').addEventListener('click',()=>{try{localStorage.setItem('dil','en')}catch(e){}});addEventListener('scroll',()=>document.querySelector('.bar').classList.toggle('on',scrollY>40),{passive:true});
+const $=i=>document.getElementById(i),A='a/',HS=[{"id": "Pehlivan", "c": "#285ec0", "n": "Pehlivan", "t": "Dev omuzlu güreşçi, göğsünde enerji çekirdeği", "y": "Kement", "a": "Önündeki top taşıyanı yakalar, topu kapar.", "k": "İnsan"}, {"id": "Demirci", "c": "#b83129", "n": "Demirci", "t": "Anadolulu demirci, bir eli dev çekiç", "y": "Örs Darbesi", "a": "Yere vurur: yakındaki rakipler savrulur, top düşer.", "k": "İnsan"}, {"id": "Kapoeyra", "c": "#218481", "n": "Kapoeyra", "t": "Brezilyalı kapoeyra ustası, sırtında berimbau", "y": "Ginga", "a": "1,6 saniye müdahale edilemez ve hızlanır.", "k": "İnsan"}, {"id": "Itfaiyeci", "c": "#b8332f", "n": "İtfaiyeci", "t": "Kasklı itfaiyeci, sırtında hava tüpü", "y": "Hortum", "a": "Rakipleri tazyikli suyla iter, yavaşlatır.", "k": "İnsan"}, {"id": "Kurye", "c": "#208143", "n": "Kurye", "t": "Şehir kuryesi, iki dev mekanik kol", "y": "Ekspres", "a": "3 saniye hızlanır, pasları hedefe kilitlenir.", "k": "Cyborg"}, {"id": "Dalgic", "c": "#b3632d", "n": "Dalgıç", "t": "Pirinç kasklı dalgıç, pervaneli kol", "y": "Pervane", "a": "Topla birlikte hızla ileri fırlar.", "k": "Cyborg"}, {"id": "Cerrah", "c": "#2f37b8", "n": "Cerrah", "t": "Örümcek kollu cerrah", "y": "Neşter", "a": "Rakibin topunu örümcek kollarıyla çeker.", "k": "Cyborg"}, {"id": "Pilot", "c": "#2f78b8", "n": "Pilot", "t": "Sırtında kanatlı jetpack taşır", "y": "Art Yakıcı", "a": "1,8 saniye boyunca çok yüksek hıza çıkar.", "k": "Cyborg"}, {"id": "Hamal", "c": "#a8692b", "n": "Hamal", "t": "Kambur yük robotu, sırtında kasalar", "y": "Yük Kalkanı", "a": "3 saniye müdahale edilemez.", "k": "Robot"}, {"id": "Kule", "c": "#2982a3", "n": "Kule", "t": "Uzun bacaklı gözcü robot", "y": "Gözcü Işını", "a": "Önündeki rakipleri ağırlaştırır.", "k": "Robot"}, {"id": "Kazan", "c": "#228844", "n": "Kazan", "t": "Bacalı buhar kazanı robotu", "y": "Buhar Bulutu", "a": "Bulutun içindeki rakipler yavaşlar.", "k": "Robot"}, {"id": "Simsek", "c": "#b4458f", "n": "Şimşek", "t": "Aerodinamik yarış robotu", "y": "Yıldırım", "a": "Topla birlikte 6 metre ileri ışınlanır.", "k": "Robot"}],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const load=v=>{if(!v.src)v.src=v.dataset.src},go=v=>{load(v);const p=v.play();if(p)p.catch(()=>{})};
+// fragman
+const F=$('film'),fv=F.querySelector('video');$('ac').onclick=()=>{F.showModal();go(fv)};F.addEventListener('close',()=>fv.pause());F.onclick=e=>{if(e.target===F||e.target.closest('button'))F.close()};
+// gorunen videolar oynar
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&!calm?go(e.target):e.target.pause()),{threshold:.25});document.querySelectorAll('video.auto').forEach(v=>io.observe(v));
+// goller
+const gs=[...document.querySelectorAll('.goal video')],gb=[...document.querySelectorAll('.goal .tabs button')];let g=0,gv=false;
+const goal=(i,u)=>{gs[g].pause();gb[g].style.setProperty('--p',0);g=i;gs.forEach((v,k)=>v.classList.toggle('on',k===i));gb.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));if(gv&&(!calm||u)){if(gs[i].src)gs[i].currentTime=0;go(gs[i]);load(gs[(i+1)%3])}};
+gs.forEach((v,i)=>{v.onended=()=>goal((i+1)%3);v.ontimeupdate=()=>i===g&&gb[i].style.setProperty('--p',v.currentTime/v.duration||0)});gb.forEach((b,i)=>b.onclick=()=>goal(i,1));
+new IntersectionObserver(es=>{gv=es[0].isIntersecting;gv?goal(g):gs[g].pause()},{threshold:.3}).observe($('goller'));
+// kahramanlar
+const hb=[...$('sec').children];const hero=i=>{const h=HS[i];$('kahramanlar').style.setProperty('--c',h.c);const k=$('kah');k.src=A+'k/'+h.id+'.webp';k.alt=h.n;k.classList.remove('in');void k.offsetWidth;k.classList.add('in');$('buyuk').textContent=$('ad').textContent=h.n;$('tur').textContent=h.k;$('tag').textContent=h.t;$('yet').textContent=h.y;$('ack').textContent=h.a;hb.forEach((b,q)=>b.setAttribute('aria-pressed',q===i));new Image().src=A+'k/'+HS[(i+1)%12].id+'.webp'};hb.forEach((b,i)=>b.onclick=()=>hero(i));
+// kostum rayi
+const ray=$('ray'),adim=()=>ray.firstElementChild.offsetWidth+18;$('ileri').onclick=()=>ray.scrollBy({left:adim()*2,behavior:'smooth'});$('geri').onclick=()=>ray.scrollBy({left:-adim()*2,behavior:'smooth'});
+// kariyer ekranlari
+const cb=[...$('list').children];cb.forEach((b,i)=>b.onclick=()=>{$('ekr').src=b.dataset.e;$('ekr').alt=b.firstElementChild.textContent;cb.forEach((c,k)=>c.setAttribute('aria-pressed',k===i))});
+// acilis: derinlik ve kivilcimlar
+if(!calm){const im=[...document.querySelectorAll('[data-d]')];let mx=0,my=0,x=0,y=0;addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}});
+const c=$('kiv'),q=c.getContext('2d'),P=Array.from({length:46},()=>({x:Math.random(),y:Math.random(),v:.02+Math.random()*.06,s:1+Math.random()*2.4,f:Math.random()*6}));let W,Hh,son=0,vis=true;
+const olc=()=>{W=c.width=c.offsetWidth;Hh=c.height=c.offsetHeight};olc();addEventListener('resize',olc);new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)requestAnimationFrame(ciz)}).observe(c);
+function ciz(t){if(!vis)return;const dt=Math.min(.05,(t-son)/1e3);son=t;x+=(mx-x)*.06;y+=(my-y)*.06;const s=scrollY/innerHeight;im.forEach(i=>i.style.translate=(-x*i.dataset.d*1.6)+'px '+(-y*i.dataset.d-s*i.dataset.d*2.2)+'px');q.clearRect(0,0,W,Hh);q.globalCompositeOperation='lighter';for(const p of P){p.y-=p.v*dt;p.x-=p.v*dt*.7;if(p.y<-.02||p.x<-.02){p.y=.5+Math.random()*.6;p.x=.3+Math.random()*.9}q.fillStyle='rgba(255,'+(150+p.s*30|0)+',70,'+(.35+.3*Math.sin(t/300+p.f))+')';q.beginPath();q.arc(p.x*W,p.y*Hh,p.s,0,7);q.fill()}requestAnimationFrame(ciz)}}
 }
 </script>
 </body>
